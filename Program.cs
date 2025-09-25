@@ -11,6 +11,7 @@ namespace project
         static void Main(string[] args)
         {
             Console.WriteLine("Hi my name is Jonha");
+            Console.WriteLine("Kleins feature");
         }
     }
 }
