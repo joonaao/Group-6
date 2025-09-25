@@ -12,6 +12,7 @@ namespace project
         {
             Console.WriteLine("Hi my name is Jonha");
             Console.WriteLine("Kleins feature");
+            Console.WriteLine("John rodd POGI");
         }
     }
 }
